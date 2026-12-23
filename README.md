@@ -1,5 +1,14 @@
 # Android AI Universal Connector
 
+> **Status (23 Des 2026): referensi / dorman — belum production-ready.**
+> Bagian dari keluarga repositori [StrategyG](https://github.com/StrategyG).
+> Repositori ini dipertahankan sebagai referensi; fungsi gateway MCP-nya
+> tumpang tindih dengan repositori StrategyG lain yang lebih matang dan
+> gateway remote-nya masih prototipe yang belum dideploy. Jangan deploy
+> atau publish dari repositori ini tanpa keputusan eksplisit pemilik.
+> Tidak ada file lisensi, jadi keberadaan publik repositori ini tidak
+> memberikan hak penggunaan apa pun.
+
 Fondasi konektor AI multi-model yang dirancang agar berbagai assistant dapat berinteraksi dengan layanan digital dan perangkat Android melalui antarmuka standar, kontrol kebijakan, dan persetujuan manusia.
 
 > **Status saat ini: P0 lulus CI; gateway remote masih prototipe dan belum dideploy.** Branch ini menyediakan server MCP lokal berbasis stdio, registry konektor, policy allowlist, task draft, approval request, audit event, serta prototipe gateway Streamable HTTP yang memvalidasi bearer token melalui OAuth token introspection. Belum ada konektor Gmail/YouTube/Meta/TikTok/Shopee yang melakukan panggilan API nyata, belum ada konfigurasi identity provider nyata, belum ada aplikasi Android, dan belum ada deployment staging/production.
